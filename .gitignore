@@ -21,3 +21,6 @@ reports/*.md
 
 # OS / editor
 .DS_Store
+
+# Google Ads credentials
+google-ads.yaml
